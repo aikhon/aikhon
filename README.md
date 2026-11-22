@@ -1,5 +1,5 @@
 ## Alikhan Ikhlassov. A chill guy.
-a 19 years old teen | long-distance runner | fullstack dev
+a 19 years old teen | middle & long-distance runner | fullstack dev
 
 love building. gradually learning frontend & devops, moving to fullstack.
 - lang: python, javascript, typescript, sql;
