@@ -1,7 +1,8 @@
 ## Alikhan Ikhlassov. A chill guy.
 a 19 years old teen | middle & long-distance runner | fullstack dev
 
-* currently a system administrator @ asa-tech.kz
+* software engineer @ join-way.com
+* system administrator @ asa-tech.kz
 
 love building. gradually learning frontend & devops, moving to fullstack.
 - lang: python, javascript, typescript, sql;
